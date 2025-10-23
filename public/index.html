@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevBoard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0d1117;
+      color: #c9d1d9;
+      text-align: center;
+      padding: 20px;
+    }
+    canvas { background: #161b22; margin: 20px auto; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1>🖥️ DevBoard</h1>
+  <p id="os">Loading system info...</p>
+  <canvas id="cpuChart" width="400" height="200"></canvas>
+  <canvas id="memChart" width="400" height="200"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
